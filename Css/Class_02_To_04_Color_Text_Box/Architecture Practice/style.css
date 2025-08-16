@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.main-parent {
+    width: 100%;
+    height: 650px;
+    background-color: rgb(209, 208, 205);
+}
+
+
+.sub-main-parent {
+
+    float: left;
+    width: 90%;
+    height: 480px;
+    margin: 50px 65px;
+    background-color: brown;
+}
+
+.boxes {
+
+    /* float: left; */
+    width: 35%;
+    height: 430px;
+    margin-top: 25px;
+    background-color: coral;
+}
+
+#facebook-head{
+
+    /* float: left; */
+}
+
+#lora{
+    padding-top: 25px;
+}
+
+.sub-parent1{
+
+    float: left;
+}
+
+.sub-parent2 {
+    margin-left: 790px;
+
+}
+
+.login-form {
+
+    /* float: left; */
+    width: 100%;
+    height: 400px;
+    background-color: white;
+}
+
+#para {
+
+    margin-top: 12px;
+    text-align: center;
+    background-color: rgb(103, 230, 45);
+}
+
+.footer{
+
+    float: left;
+    width: 100%;
+    height: 250px;
+    background-color: white;
+}

@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main-parent{
+
+    width: 100%;
+    height: 599px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: burlywood;
+}
+
+.parent-task{
+
+    width: 35%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    border: 5px solid black;
+}
+
+.sameWidth{
+
+    width: 90%;
+    background-color: grey;
+}
+
+.header{
+
+    height: 80px;
+}
+
+.content{
+
+    height: 200px;
+    background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+}
+
+.content-work{
+
+    width: 47%;
+    height: 200px;
+    display: flex;
+    background-color: gray;
+}
+
+.right{
+
+    background-color: transparent;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.boxes{
+
+    width: 100%;
+    height: 90px;
+    background-color: gray;
+}
+.down-content{
+
+    height: 110px;
+}
+
+.footer{
+
+    height: 50px;
+}

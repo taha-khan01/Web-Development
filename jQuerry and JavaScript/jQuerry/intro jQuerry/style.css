@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+
+    width: 98.9vw;
+    height: 200vh;
+    background-color: black;
+    display: flex;
+    gap: 500px;
+    flex-direction: column;
+}
+
+.parentBoxes{
+
+    width:98.9vw;
+    height: 200px;
+    background-color: blue;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+} 
+
+.boxes{
+
+    width: 100px;
+    height: 100px;
+    background-color: brown;
+    display: flex;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+
+.middleParent{
+    
+    background-color: teal;
+}

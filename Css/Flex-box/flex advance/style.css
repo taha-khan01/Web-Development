@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.main {
+
+    width: 100%;
+    height: 899px;
+    background-color: blueviolet;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.parent-boxes {
+
+    width: 70%;
+    height: 250px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-items: center;
+    background-color: black;
+}
+
+.parent-boxes2 {
+
+    width: 70%;
+    height: 250px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-items: center;
+    background-color: black;
+}
+
+.boxes {
+
+    width: 80px;
+    height: 80px;
+    background-color: brown;
+}
+
+.boxes2 {
+
+    width: 80px;
+    height: 80px;
+    background-color: brown;
+}
+
+.one {
+
+    flex-grow: 1;
+}
+
+.two {
+
+    flex-grow: 1;
+}
+
+.three {
+
+    flex-grow: 1;
+}
+
+.four {
+
+    flex-grow: 1;
+}
+
+.five {
+
+    flex-grow: 1;
+}
+
+.six {
+
+    flex-grow: 1;
+}
+
+.seven {
+
+    flex-grow: 1;
+}
+
+.eight {
+
+    flex-grow: 1;
+}
+
+.parent-boxes3 {
+
+    width: 70%;
+    height: 250px;
+    display: flex;
+    justify-content: space-evenly;
+    /* flex-wrap: wrap; */
+    align-items: center;
+    background-color: black;
+}
+
+.boxes3 {
+
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: brown;
+}
+
+.b1 {
+    order: 0;
+}
+
+.b2 {
+    order: 0;
+}
+
+.b3 {
+    order: 0;
+}
+
+.b4 {
+    order: 0;
+}
+
+.b5 {
+    order: 0;
+}
+
+/* explore shrink */
+
+.main2 {
+
+    width: 100%;
+    height: 599px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blue;
+
+}
+
+.parent-box {
+
+    width: 60%;
+    height: 400px;
+    display: flex;
+    /* justify-content: space-evenly; */
+    flex-wrap: wrap;
+    background-color: cadetblue;
+}
+
+.boxess {
+
+    display: flex;
+    flex-grow: 1;
+    flex-basis: 200px;
+    height: 100px;
+    background-color: var(--bgColor);
+}

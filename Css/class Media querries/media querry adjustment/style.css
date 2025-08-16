@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.main {
+
+    width: 100%;
+    height: 1999px;
+    background-color: cadetblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.blackNavbar {
+
+    background-color: black;
+    color: white;
+
+}
+
+nav {
+
+    padding: 0;
+    margin: 0;
+    height: 85px;
+}
+
+.nav {
+
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+}
+
+.left {
+
+    width: 20%;
+    height: 60px;
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    /* background-color: aqua; */
+}
+
+.heading1 {
+
+    color: white;
+    font-size: 30px;
+}
+
+.parent-nav {
+
+    width: 65%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    /* background-color: azure; */
+
+}
+
+.nav-item {
+    display: flex;
+    /* background-color: brown; */
+    padding: 20px;
+    font-size: 18px;
+    color: white;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.icon-parent {
+
+    display: none;
+}
+
+.nav-item:hover {
+
+    border-bottom: 2px solid white;
+}
+
+.primary-btn {
+
+    background-color: green;
+
+}
+
+
+.container-fluid {
+
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar-toggler {
+
+    display: none;
+}
+
+
+.slider {
+
+    width: 50%;
+    height: 400px;
+    background-color: brown;
+}
+
+.sliding-panel {
+
+    width: 100%;
+    height: 400px;
+}
+
+.images {
+
+    width: 100%;
+    height: 400px;
+    
+}
+
+.cont-drop-item{
+
+    width: 50%;
+    height: 400px;
+    position: relative;
+    display: flex;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9SRRmhH4X5N2e4QalcoxVbzYsD44C-sQv-w&s');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+    /* background-color: darkgray; */
+}
+
+.cont-drop-item:hover .after-text{
+
+    display: block;
+
+}
+
+.cont-drop-item:hover .before-text{
+
+    display: none;
+}
+
+
+.after-text{
+
+    display: none;
+
+}
+
+
+.paragraph{
+
+    width: 300px;
+    color: white;
+    position: absolute;
+    left: 60%;
+    top: 70%;
+    transform: translate(-50%,-45%);
+    background-color: aqua;
+}
+
+
+
+@media only screen and (min-width:320px) and (max-width:600px) {
+
+    .main {
+
+        background-color: coral;
+    }
+
+    .parent-nav {
+
+        justify-content: end;
+    }
+
+    .left {
+
+        align-items: center;
+        /* background-color: aqua; */
+        width: 30%;
+
+    }
+
+    .navbar-toggler {
+
+        display: block;
+    }
+
+    .icon-parent {
+
+        /* background-color: aqua; */
+        width: 20%;
+        display: flex;
+        justify-content: center;
+
+    }
+
+    .heading {
+
+        font-size: 28px;
+    }
+
+    .nav-item {
+
+        font-size: 14px;
+    }
+
+    .parent-nav {
+
+        display: none;
+    }
+
+}

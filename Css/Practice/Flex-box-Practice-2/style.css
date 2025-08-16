@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main-parent{
+    width: 100%;
+    height: 599px;
+    background-color: gray;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.major-dives{
+
+    width: 100%;
+    height: 100px;
+    background-color: blue;
+    display: flex;
+    justify-content: space-between;        
+    flex-wrap: wrap;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    border-radius: 50%;
+}
+
+.left{
+    width: 40%;
+    height: 100px;
+    background-color: brown;
+    display: flex;
+    justify-content: right;
+}
+
+.right{
+    width: 40%;
+    height: 100px;
+    background-color: brown;
+}

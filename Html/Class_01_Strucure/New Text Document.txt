@@ -1,0 +1,36 @@
+www = World Wide Web
+HTTP = Hyper Text Transfer Protocol
+HTTPS = Hyper Text Transfer Protocol Security
+
+HTML = Hyper/Hyperlink Text Markup language
+
+<>/;":!?!@#$%^&*()
+
+html depend on Tags/Elements
+
+<html> = opening tag/Element
+</html> = closing tag/element
+
+<html>
+<head>
+
+	<title></title>
+
+</head>
+<body>
+
+<h1>Khizar</h1>
+
+<h2>Khizar</h2>
+
+<h3>Khizar</h3>
+
+<h4>Khizar</h4>
+
+<h5>Khizar</h5>
+
+<h6>Khizar</h6>
+
+</body>
+</html>
+

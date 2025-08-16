@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Form</title>
+</head>
+
+<body>
+
+
+    <center>
+
+        <h1 style="background-color: blueviolet;float: left; width: 50%; padding: 20px;border: 2px solid black;">Form
+        </h1>
+
+        <form action="./submitted.html">
+
+            <table cellspacing="5" cellpadding="2">
+                <tr>
+                    <td><label>Username</label></td>
+                    <td><label><input placeholder="Username" minlength="4" maxlength="12" required type="text"></label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Password</td>
+                    <td><label><input placeholder="Password" type="password"></label></td>
+                </tr>
+                <tr>
+                    <td><label>Email</label></td>
+                    <td><label><input required type="email"></label></td>
+                </tr>
+                <tr>
+                    <td><label>Phone</label></td>
+                    <td><label><input type="number"></label></td>
+                </tr>
+                <tr>
+                    <td><label>Phone</label></td>
+                    <td><label><input type="tel"></label></td>
+                </tr>
+                <tr>
+                    <td><label>Gender</label></td>
+                    <td><label><input name="gender" type="radio">Male <input name="gender" type="radio">Female</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Courses</label>
+                    </td>
+                    <td><label><input type="checkbox">English <input type="checkbox">Urdu <input
+                                type="checkbox">Math</label></td>
+                </tr>
+                <tr>
+                    <td><label>Date of Birth</label></td>
+                    <td><label><input type="date"></label></td>
+                </tr>
+                <tr>
+                    <td>Select image</td>
+                    <td><label><input type="file"></label></td>
+                </tr>
+                <tr>
+                    <td>Select City</td>
+                    <td><label>
+                            <Select>
+                                <option value="select">Select</option>
+                                <option value="Karachi">Karachi</option>
+                                <option value="Lahore">Lahore</option>
+                                <option value="Islamabad">Islamabad</option>
+                                <option value="Peshawar">Peshawar</option>
+                                <option value="Quetta">Quetta</option>
+                            </Select>
+                        </label></td>
+                </tr>
+
+                <tr>
+                    <td>Select City</td>
+                    <td><label>
+                            <input type="search" list="searching">
+                            <datalist id="searching">
+                                <option value="Karachi">Karachi</option>
+                                <option value="Lahore">Lahore</option>
+                                <option value="Islamabad">Islamabad</option>
+                                <option value="Peshawar">Peshawar</option>
+                                <option value="Quetta">Quetta</option>
+                            </datalist>
+                        </label></td>
+                </tr>
+                <tr>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><label><input type="submit"> <input type="reset"> <input value="Dabao" type="button">
+                    <button>click</button></label></td>
+
+                </tr>
+                <tr>
+                    <td><label>Feedback </label></td>
+                    <td><label><Textarea cols="30" rows="5"></Textarea></label></td>
+                </tr>
+            </table>
+        </form>
+        <br />
+        <br />
+        <br />
+
+        <fieldset>
+            <legend>Form</legend>
+            <span>Email</span>
+            <br />
+            <input type="email">
+            <br />
+            <label>Mobile</label>
+            <br />
+            <input type="tel">
+        </fieldset>
+
+
+
+        <br />
+        <br />
+        <br />
+
+        <iframe src="https://www.geo.tv/" width="70%" height="400px" frameborder="0"></iframe>
+
+        <br>
+        <br>
+        <br>
+        <fieldset>
+            <legend>Form</legend>
+        </fieldset>
+    </center>
+
+</body>
+
+</html>

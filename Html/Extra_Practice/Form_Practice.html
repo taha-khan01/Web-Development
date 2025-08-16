@@ -1,0 +1,153 @@
+<html>
+<head>
+ <title>Forms</title>
+</head>
+<body>
+ <form action="http://www.example.com/review.php" method="Post">
+ <fieldset>
+ <legend>
+ Your Details:
+ </legend>
+ <label>
+ Name:
+ <input type="text" name="name" size="30" maxlength="100">
+ </label>
+ <br />
+ <label>
+ Email:
+ <input type="email" name="email" size="30" maxlength="100">
+ </label>
+ <br />
+ </fieldset>
+ <br />
+ <fieldset>
+ <legend>
+ Your Review:
+ </legend>
+ <p>
+ <label for="hear-about">
+ How did you hear about us?
+ </label>
+ <select name="referrer" id="hear-about">
+ <option value="google">Google</option>
+ <option value="friend">Friend</option>
+ <option value="advert">Advert</option>
+ <option value="other">Other</option>
+ </select>
+ </p>
+ <p>
+FORMS 172 Example FORMS Would you visit again?
+ <br />
+ <label>
+ <input type="radio" name="rating" value="yes" />
+ Yes
+ </label>
+ <label>
+ <input type="radio" name="rating" value="no" />
+ No
+ </label>
+ <label>
+ <input type="radio" name="rating" value="maybe" />
+ Maybe
+ </label>
+ </p>
+ <p>
+ <label>
+ Comments:
+ </label>
+ <br />
+ <textarea rows="4" cols="40" id="comments">
+ </textarea>
+ </p>
+ <label>
+ <input type="checkbox" name="subscribe" checked="checked" />
+ Sign me up for email updates
+ </label>
+ <br />
+ <input type="submit" value="Submit review" />
+ </fieldset>
+ </form>
+
+    <form action="./index.html">
+
+        <fieldset>
+
+            <legend>
+                Your Details:
+            </legend>
+
+            <label>
+                Name:                 
+                <input pattern="[A-Za-z ]+" required type="text" name="name" size="30" maxlength="10">
+            </label>
+                
+            <br>
+
+            <label>
+                Email: 
+            </label>
+
+            <input type="email" name="email" size="30" maxlength="20">
+
+        </fieldset>
+
+        <br>
+        
+        <fieldset>
+
+            <legend>
+                Your Review:
+            </legend>
+
+            <p>
+                <label for="Part">
+                    How did you hear about us?
+                <select name="Part" id="">
+                    <option value="Google">Google</option>
+                    <option value="Friend">Friend</option>
+                    <option value="Advert">Advert</option>
+                    <option value="Other">Other</option>
+                </select>
+                </label>
+            </p>
+
+            <p>
+                <label>
+                    FORMS 172 Example FORMS Would you visit again?
+                    
+                    <br>
+                    
+                    <input type="radio" name="Form" id="Yes"> 
+                    Yes
+                    <input type="radio" name="Form" id="No">
+                    No
+                    <input type="radio" name="Form" id="Maybe">
+                    Maybe
+                </label>
+            </p>
+
+            <label for="Comments">
+                Comments: 
+
+                <br>
+
+                <textarea rows="4" cols="40" id="Comments" placeholder="Please leave positive comments"  ></textarea>
+            </label>
+
+            <p>
+                <label>
+                    <input type="checkbox" checked>
+                    Sign me up for email update 
+                </label>
+                <br>
+                <label>
+                    <input type="submit" value="Submit  review">
+                </label>                
+            </p>
+            
+        </fieldset>
+        
+    </form>
+
+</body>
+</html>

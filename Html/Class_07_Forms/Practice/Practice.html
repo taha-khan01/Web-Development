@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Practice</title>
+
+    <style>
+
+        #Form{
+            color: white;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <center>
+
+        <h1>Form</h1>
+
+        <form action="./Submitted.html">
+
+            <table cellpadding="10" width="80%" id="Form" bgcolor="#03B7F4">
+
+                <tr>
+                    <td>FIRST NAME</td>
+                    <td><input required placeholder="Enter first name" maxlength="30" type="text"> ( max 30 characters a-z and A-Z )</td>
+                </tr>
+
+                <tr>
+                    <td>LAST NAME</td>
+                    <td><input required placeholder="Enter last name" maxlength="30" type="text"> ( max 30 characters a-z andA-Z )</td>
+                </tr>
+
+                <tr>
+                    <td>DATE OF BIRTH</td>
+                    <td><input required type="date"></td>
+                </tr>
+
+                <tr>
+                    <td>EMAIL ID</td>
+                    <td><input placeholder="Enter email id" required type="email"></td>
+                </tr>
+
+                <tr>
+                    <td>MOBILE NUMBER</td>
+                    <td><input required placeholder="Enter mobile number" type="tel"></td>
+                </tr>
+
+                <tr>
+                    <td>GENDER</td>
+                    <td><input required name="gender" type="radio"> Male <input required name="gender" type="radio"> Female</td>
+                </tr>
+                
+                <tr>
+                    <td>ADDRESS</td>
+                    <td><textarea required cols="25" rows="5"></textarea></td>
+                </tr>
+
+                <tr>
+                    <td>CITY</td>
+                    <td>
+                        <select>
+                            <option value="Karachi">Karachi</option>
+                            <option value="Lahore">Lahore</option>
+                            <option value="Islamabad">Islamabad</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Martial Status</td>
+                    <td>
+                        <input list="SSS" type="search">
+                        <datalist id="SSS">
+                            <option value="Single">Happy</option>
+                            <option value="Unmarried">Couple</option>
+                            <option value="Married">Regret</option>
+                        </datalist>
+                    </td>
+                </tr>
+                </tr>
+
+                <tr>
+                    <td>RESULT DOCUMENT</td>
+                    <td><input required type="file"></td>
+                </tr>
+                
+                <tr>
+                    <td>PIN CODE</td>
+                    <td><input required placeholder="Enter pin code" maxlength="6" type="tel"> (6 digit number)</td>
+                </tr>
+
+                <tr>
+                    <td>STATE</td>
+                    <td><input required placeholder="Enter state" maxlength="30" type="text"> ( max 30 characters a-z andA-Z )</td>
+                </tr>
+
+                <tr>
+                    <td>COUNTRY</td>
+                    <td>
+                        <input list="AAA" required type="search">
+                        <datalist id="AAA">
+                            <option value="Rich">USA</option>
+                            <option value="Beggar">Pakistan</option>
+                            <option value="Dirtiest">India</option>
+                            <option value="Cleanest">Japan</option>
+                        </datalist>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>HOBBIES</td>
+                    <td>Drawing <input type="checkbox"> Singing <input type="checkbox"> Dancing <input type="checkbox"> Stretching <input type="checkbox"><br>Others <input type="checkbox"> <input type="text"></td>
+                </tr>
+
+                <tr>
+                    <td>QUALIFICATION</td>
+                    <td>
+                        <table cellpadding="10">
+
+                            <tr>
+                                <td colspan="2">SLNo. Examination</td>
+                                <th>Board</th>
+                                <th>Percentage</th>
+                                <th>Year of Passing</th>
+                            </tr>
+
+                            <tr>
+                                <td>1</td>
+                                <td>Class X</td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                            </tr>
+
+                            <tr>
+                                <td>2</td>
+                                <td>Class XII</td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                            </tr>
+
+                            <tr>
+                                <td>3</td>
+                                <td>Graduation</td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                            </tr>
+
+                            <tr>
+                                <td>4</td>
+                                <td>Masters</td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                            </tr>
+
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td><center>(10 char max)</center></td>
+                                <td>(upto 2 decimal)</td>
+                            </tr>                            
+
+                        </table>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>COURSES APPLIED FOR</td>
+                    <td>BCA <input required name="course" type="radio"> B.Com <input required name="course" type="radio"> B.Sc <input required name="course" type="radio"> B.A <input required name="course" type="radio"></td>
+                </tr>
+
+                <tr>
+                    <th colspan="2"><input  type="reset"> <input type="submit"></th>
+                </tr>
+
+            </table>
+
+        </form>
+
+    </center>
+
+</body>
+
+</html>

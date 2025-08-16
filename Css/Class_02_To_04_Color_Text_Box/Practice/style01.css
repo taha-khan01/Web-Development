@@ -1,0 +1,166 @@
+
+@font-face {
+    font-family: My second font;
+    src: url(./Assets/Fonts/BebasNeue-Regular.ttf);
+}
+.Heading1{
+ 
+    font-weight: bolder;
+    font-style: oblique;
+    font-size: 34px;
+    text-decoration: underline;
+    text-decoration-style: double;
+    text-shadow: 10px 5px 20px black;    
+    color: white;
+    background-color: forestgreen;
+    border: yellow dashed 10px;
+    /* border-style: ridge; */
+    line-height: 35px;
+    text-align: center;
+    margin-left: 150px;
+    margin-right: 150px;
+    padding: 30px 30px;
+    letter-spacing: 2px;
+    word-spacing: 10px;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+
+.Para1{
+
+    font-weight: bolder;
+    font-style: oblique;
+    font-size: x-large;
+
+    text-decoration: underline;
+    text-decoration-style: double;
+    /* text decoration only take over-under-line through but if u do by this way u can unlock all the left one  */
+    text-shadow: 10px 5px 20px black;
+    /* 1. px= x-axis 2. px= y-axis 
+    3. px= blur 4. Negative(-)= left and Positive(+)= Right 5. same as point 4 but vertically  */
+        
+    color: black;
+    background-color: forestgreen;
+    border: black solid 10px;
+    border-style: ridge;
+    line-height: 35px;
+    text-align: center;
+    margin-left: 150px;
+    margin-right: 150px;
+    padding: 30px;
+    letter-spacing: 2px;
+    word-spacing: 10px;
+    text-transform: capitalize;
+}
+
+.Heading2{
+
+    font-weight: bolder;
+    font-style: oblique;
+    font-size: 34px;
+    text-decoration: underline;
+    text-decoration-style: double;
+    text-shadow: 10px 5px 20px black;    
+    color: black;
+    background-color: forestgreen;
+    border: black solid 10px;
+    border-style: ridge;
+    line-height: 35px;
+    text-align: center;
+    margin-left: 150px;
+    margin-right: 150px;
+    padding: 30px;
+    letter-spacing: 2px;
+    word-spacing: 10px;
+    text-transform: capitalize;
+    cursor: pointer;
+    border-radius: 30px;
+}
+
+.Heading2:hover{
+    background-image: linear-gradient(to left bottom, #f90b0b, #ff003b, #ff005f, #ff0083, #fe00a6, #ff009d, #ff0095, #ff008d, #ff465e, #ff862a, #ffc000, #dff403);
+    color: white;
+    text-shadow: 
+    0 0 5px cyan,
+    0 0 10px cyan,
+    0 0 20px cyan;
+}
+
+.Para2{
+
+    font-weight: 900;
+    font-style: oblique;
+    font-size: x-large;
+    text-decoration: underline;
+    text-decoration-style: double;
+    text-shadow: 10px 5px 20px black;    
+    color: black;
+    background-color: forestgreen;
+    border: black solid 10px;
+    border-style: ridge;
+    line-height: 35px;
+    text-align: center;
+    margin-left: 150px;
+    margin-right: 150px;
+    padding: 30px;
+    letter-spacing: 2px;
+    word-spacing: 10px;
+    text-transform: capitalize;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+.Para2:hover{
+
+    background-image: linear-gradient(to left bottom, #050ebc, #003bcd, #0058d9, #0072df, #008ae2, #0099e2, #00a6df, #00b2d9, #00bad0, #00c0b8, #00c394, #03c467);
+    color: white;
+    text-shadow: 
+    0 0 5px cyan,
+    0 0 10px cyan,
+    0 0 20px cyan;    
+    font-family: My second font;
+}
+
+.Para2::first-letter{
+    font-size: 80px;
+}
+
+.Para2::first-line{
+    font-size: 30px;
+}
+
+.container{
+    width: 500px;
+    height: 500px;
+    border: 5px solid black;
+    border-style: ridge;
+    border-radius: 50%;
+    text-align: center;
+    margin-top: 10px ;
+    background-image: linear-gradient(to left bottom, #050ebc, #003bcd, #0058d9, #0072df, #008ae2, #0099e2, #00a6df, #00b2d9, #00bad0, #00c0b8, #00c394, #03c467);
+    color: white;
+}
+
+.container:hover .content{
+    display: block;
+}
+
+.content{
+    margin-top: 240px;
+    display: none;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: 'myFont';
+    text-shadow: 
+    0 0 5px cyan,
+    0 0 10px cyan,
+    0 0 20px cyan; 
+}
+
+
+/* [class=""] {
+    font-size: xx-large;
+    font-style: italic;
+    font-weight: 900;
+    if u just add attribute without value and give css in this way it will work and its called Existence
+} */
